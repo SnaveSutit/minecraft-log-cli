@@ -1,0 +1,39 @@
+{
+	"typescript.tsserver.experimental.enableProjectDiagnostics": true,
+	"eslint.enable": true,
+	"editor.formatOnSave": true,
+	"prettier.enable": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit",
+		"source.fixAll.ts": "explicit",
+		"source.fixAll.sortJSON": "explicit",
+		"source.addMissingImports.ts": "explicit",
+		"source.organizeImports": "explicit",
+		"source.sort.json": "explicit",
+		"source.sortImports": "explicit",
+		"source.removeUnused.ts": "never",
+		"source.removeUnusedImports": "explicit",
+		"source.organizeLinkDefinitions": "explicit"
+	},
+	"files.exclude": {
+		"**/.git": true,
+		"**/.svn": true,
+		"**/.hg": true,
+		"**/CVS": true,
+		"**/.DS_Store": true,
+		"**/Thumbs.db": true,
+		"**/node_modules": true
+	},
+	"npm.exclude": ["**/node_modules"],
+	"errorLens.excludePatterns": ["**/node_modules/**/*"],
+	"eslint.validate": ["javascript", "typescript"],
+	"eslint.useFlatConfig": true,
+	"eslint.problems.shortenToSingleLine": true,
+	"workbench.colorCustomizations": {
+		"editorGroupHeader.tabsBorder": "#3FA34D",
+		"commandCenter.foreground": "#ffffffdd",
+		"commandCenter.background": "#7B4B2777",
+		"commandCenter.border": "#3FA34D"
+	}
+}
